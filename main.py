@@ -10,15 +10,14 @@ Heart: 1.0 g lavender oil, 0.7 g orange blossom absolute (10%),
 0.4 g jasmine absolute (10%)
 Base: 0.6 g vanilla extract, 0.5 g cedarwood oil, 0.4 g musk accord,
 0.2 g amber accord
-Carrier: 23.4 g perfumer's alcohol
+Carrier: 23.4 g perfumer's alcohol (30.0 g total)
 1. Weigh base oils into a dark glass bottle, then heart, then top;
 heaviest notes anchor the blend.
 2. Add alcohol, cap, roll gently 30 seconds - do not shake hard.
 3. Macerate 14 days in a cool dark cupboard, rolling daily; lavender
 softens, vanilla rounds out in week two.
 4. Rest 2 days, decant to a spray bottle.
-Safety: patch-test inner wrist, wait 24 h; stop if it itches. Keep
-from flames.
+Safety: patch-test inner wrist, wait 24 h; stop if it itches.
 """
 
 
